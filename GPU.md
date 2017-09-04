@@ -1,0 +1,1 @@
+[ここ](https://www.amazon.co.jp/s/?ie=UTF8&keywords=%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3%E3%83%83%E3%82%AF%E3%83%9C%E3%83%BC%E3%83%89+geforce&tag=googhydr-22&index=aps&jp-ad-ap=0&hvadid=181329021577&hvpos=1t1&hvnetw=g&hvrand=9273814840868772380&hvpone=&hvptwo=&hvqmt=b&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1009279&hvtargid=kwd-12303134846&ref=pd_sl_buf5j3kwj_b)でGPU買えます。
