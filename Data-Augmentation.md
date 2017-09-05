@@ -1,0 +1,19 @@
+論文では
+
+* elastic deformation (key concept)
+* shift
+* rotation
+* gray value variation
+
+が扱われている。
+
+    tf.random_crop
+    tf.image.random_contrast
+    tf.image.transpose_image
+    tf.image.rot90
+    tf.image.resize_images
+
+あたりを使えばできるだろうか
+
+http://qiita.com/Hironsan/items/e20d0c01c95cb2e08b94
+http://qiita.com/Hironsan/items/d2a6364221c588867a60
