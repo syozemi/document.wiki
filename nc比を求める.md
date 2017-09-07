@@ -1,1 +1,1 @@
-<script src="https://gist.github.com/fbk1151/3d3573e901e526125a12ee9e2752fd64.js"></script>
+https://gist.github.com/fbk1151/3d3573e901e526125a12ee9e2752fd64
