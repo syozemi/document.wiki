@@ -19,5 +19,5 @@ https://gist.github.com/F-ridge/aca0b725860280cb235f05dcafb43060
 ~~あたりを使えばできるだろうか~~
 →なんかうまくいかなかったのでOpencvでやった
 
-http://qiita.com/Hironsan/items/e20d0c01c95cb2e08b94
-http://qiita.com/Hironsan/items/d2a6364221c588867a60
+~~http://qiita.com/Hironsan/items/e20d0c01c95cb2e08b94~~
+~~http://qiita.com/Hironsan/items/d2a6364221c588867a60~~
