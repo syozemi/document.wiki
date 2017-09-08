@@ -1,5 +1,6 @@
 **できました：**
 https://gist.github.com/F-ridge/aca0b725860280cb235f05dcafb43060
+gray value variationはやってないです
 
 論文では
 
