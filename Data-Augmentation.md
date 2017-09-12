@@ -1,7 +1,7 @@
 **できました：**
 https://gist.github.com/F-ridge/aca0b725860280cb235f05dcafb43060
 
-**pictureフォルダをつくって、その中に細胞の種類ごとにフォルダを入れてつかう**
+回答済みのcell_dataを同じディレクトリに置いてつかう
 
 gray value variationはやってないです
 
